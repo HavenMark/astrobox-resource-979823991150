@@ -1,0 +1,56 @@
+{
+  "item": {
+    "id": "979823991150",
+    "restype": "watchface",
+    "name": "FORMA 刻度",
+    "description": "极简扁平风格数字表盘，兼顾日常信息与视觉秩序。\n\n动态刻度： 小时与分钟数字静止显示，分钟刻度条随秒数匀速上移，每 60 秒推进一格。\n四色切换： 点击表盘右侧刻度区域，可循环切换荧光绿、熔岩橙、冰川蓝、纯黑白 4 套主题配色。\n健康与系统数据： 集成电量、星期、日期、步数及实时心率显示。\n息屏显示： 配备原生低功耗 AOD 息屏模式，纯黑背景保留核心时间与主刻度。\n\n适配机型： Redmi Watch 6 / 小米手环 11 / 小米手环 10 Pro / 小米手环 10 / 小米手环 9 Pro / 小米手环 9",
+    "preview": [
+      "media/02_详情图_四色切换.png",
+      "media/03_详情图_息屏细节.png",
+      "media/04_详情图_动态刻度.webp",
+      "media/05_详情图_型号适配.png"
+    ],
+    "icon": "media/00_图标_1x1.webp",
+    "cover": "media/01_主图_封面.png",
+    "author": [
+      {
+        "name": "HavenMark",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmrw6": {
+      "version": "1.0.0",
+      "file_name": "downloads/FORMA-刻度-Watch6.face",
+      "versionCode": 65536
+    },
+    "xmb10": {
+      "version": "1.0.0",
+      "file_name": "downloads/FORMA-刻度-Band10.face",
+      "versionCode": 65536
+    },
+    "xmb11": {
+      "version": "1.0.0",
+      "file_name": "downloads/FORMA-刻度-Band11.face",
+      "versionCode": 65536
+    },
+    "xmb9": {
+      "version": "1.0.0",
+      "file_name": "downloads/FORMA-刻度-Band9.face",
+      "versionCode": 65536
+    },
+    "xmb9p": {
+      "version": "1.0.0",
+      "file_name": "downloads/FORMA-刻度-Band9Pro.face",
+      "versionCode": 65536
+    },
+    "xmb10p": {
+      "version": "1.0.0",
+      "file_name": "downloads/FORMA-刻度-Band10Pro.face",
+      "versionCode": 65536
+    }
+  },
+  "ext": {}
+}
