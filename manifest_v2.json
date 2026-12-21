@@ -11,7 +11,7 @@
       "media/05_详情图_型号适配.png"
     ],
     "icon": "media/00_图标_1x1.webp",
-    "cover": "media/01_主图_封面.png",
+    "cover": "media/01_主图_封面.webp",
     "author": [
       {
         "name": "HavenMark",
@@ -32,9 +32,9 @@
       "versionCode": 65536
     },
     "xmb11": {
-      "version": "1.0.0",
+      "version": "1.0.1",
       "file_name": "downloads/FORMA-刻度-Band11.face",
-      "versionCode": 65536
+      "versionCode": 65537
     },
     "xmb9": {
       "version": "1.0.0",
